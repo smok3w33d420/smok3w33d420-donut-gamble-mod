@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "smok3_donut_tracker",
+  "version": "${version}",
+  "name": "Smok3 Donut Tracker",
+  "description": "Client-side auction price tracker, bet/gamble history and profit calculator. Made by smok3.",
+  "authors": ["smok3"],
+  "contact": {},
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["smok3.donuttracker.SmokTracker"]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.1",
+    "minecraft": ">=26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
